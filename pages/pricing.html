@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing & Packages | Velocity</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/pricing.css">
+</head>
+<body>
+
+    <div class="top-controls">
+        <button class="icon-btn mirror-toggle" title="Mirror Layout">⇄</button>
+        <button id="theme-toggle" class="icon-btn" title="Toggle Theme">🌓</button>
+    </div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand-logo">
+                <span class="logo-text">VELOCITY<span class="accent-dot">.</span></span>
+            </a>
+            
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li class="dropdown">
+                        <a href="#">HOME ▼</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="index.html">CLASSIC HOME</a></li>
+                            <li><a href="premium-home.html">PREMIUM HOME</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="services.html">SERVICES</a></li>
+                    <li><a href="pricing.html" class="active">PRICING</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                    <li class="dropdown">
+                        <a href="#dashboard">DASHBOARD ▼</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="dashboard-user.html">USER DASHBOARD</a></li>
+                            <li><a href="dashboard-admin.html">ADMIN DASHBOARD</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-ctas">
+                <a href="login.html" class="btn btn-secondary desktop-only">LOGIN</a>
+                <a href="booking.html" class="btn btn-primary desktop-only">BOOK NOW</a>
+                <button class="mobile-menu-btn icon-btn" aria-label="Open Menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header" style="background: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80') center/cover; height: 40vh; min-height: 300px; display: flex; align-items: center; justify-content: center; position: relative; text-align: center;">
+        <div class="hero-overlay" style="position: absolute; inset: 0; background: rgba(0,0,0,0.75);"></div>
+        <div class="container" style="position: relative; z-index: 1;">
+            <h1 style="color: #fff; font-size: 3.5rem; font-weight: 900; text-transform: uppercase;">PERFORMANCE PACKAGES</h1>
+            <p style="color: #ccc; font-weight: 600; letter-spacing: 2px;">TRANSPARENT PRICING. NO COMPROMISES.</p>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--bg-main);">
+        <div class="container section-header">
+            <span class="kicker section-kicker">CHOOSE YOUR TIER</span>
+            <h2>ELEVATE YOUR DRIVE</h2>
+            <p style="color: var(--text-muted); font-weight: 600; max-width: 600px; margin: 0 auto;">Select the tuning package that matches your performance goals. All tiers include a comprehensive pre-tune diagnostic health check.</p>
+        </div>
+
+        <div class="container pricing-grid">
+            
+            <article class="pricing-card">
+                <div class="card-header">
+                    <h3>STAGE 1: STREET</h3>
+                    <div class="price">
+                        <span class="currency">$</span><span class="amount">499</span>
+                    </div>
+                    <p class="billing-type">One-time calibration</p>
+                </div>
+                <ul class="features-list">
+                    <li><span class="check">✓</span> Software ECU Remap</li>
+                    <li><span class="check">✓</span> Removed Speed Limiters</li>
+                    <li><span class="check">✓</span> Improved Throttle Response</li>
+                    <li><span class="check">✓</span> +15-20% HP & Torque</li>
+                    <li class="disabled"><span class="cross">✕</span> Hardware Upgrades</li>
+                    <li class="disabled"><span class="cross">✕</span> Dyno Session Included</li>
+                </ul>
+                <a href="booking.html" class="btn btn-secondary w-100">SELECT STAGE 1</a>
+            </article>
+
+            <article class="pricing-card popular-tier">
+                <div class="popular-badge">MOST POPULAR</div>
+                <div class="card-header">
+                    <h3>STAGE 2: TRACK PREP</h3>
+                    <div class="price">
+                        <span class="currency">$</span><span class="amount">1,299</span>
+                    </div>
+                    <p class="billing-type">Includes hardware installation</p>
+                </div>
+                <ul class="features-list">
+                    <li><span class="check">✓</span> Everything in Stage 1</li>
+                    <li><span class="check">✓</span> High-Flow Downpipe Install</li>
+                    <li><span class="check">✓</span> Cold Air Intake Upgrade</li>
+                    <li><span class="check">✓</span> Aggressive Pops & Bangs Map</li>
+                    <li><span class="check">✓</span> +25-35% HP & Torque</li>
+                    <li class="disabled"><span class="cross">✕</span> Forged Internals</li>
+                </ul>
+                <a href="booking.html" class="btn btn-primary w-100">SELECT STAGE 2</a>
+            </article>
+
+            <article class="pricing-card">
+                <div class="card-header">
+                    <h3>STAGE 3: APEX</h3>
+                    <div class="price">
+                        <span class="currency">$</span><span class="amount">3,499</span><span class="plus">+</span>
+                    </div>
+                    <p class="billing-type">Bespoke custom build</p>
+                </div>
+                <ul class="features-list">
+                    <li><span class="check">✓</span> Everything in Stage 2</li>
+                    <li><span class="check">✓</span> Hybrid Turbo Installation</li>
+                    <li><span class="check">✓</span> Custom Intercooler Setup</li>
+                    <li><span class="check">✓</span> 3 Hours Custom Dyno Tuning</li>
+                    <li><span class="check">✓</span> Target: Maximum Safe Output</li>
+                    <li><span class="check">✓</span> 1-Year Build Warranty</li>
+                </ul>
+                <a href="contact.html" class="btn btn-secondary w-100">CONSULT ENGINEER</a>
+            </article>
+
+        </div>
+    </section>
+
+    <footer style="background: var(--bg-surface); padding: var(--space-4) 0; text-align: center; border-top: 1px solid rgba(150,150,150,0.1);">
+        <div class="container">
+            <p style="color: var(--text-muted); font-weight: 600; font-size: 0.9rem;">&copy; 2026 Velocity Motorsports. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

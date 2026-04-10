@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velocity | Elite Auto Diagnostics & Performance</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
+    <meta
+      name="description"
+      content="Precision Care For Every Drive. Expert automotive care powered by cutting-edge technology."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-logo">
+          <span class="logo-text"
+            >VELOCITY<span class="accent-dot">.</span></span
+          >
+        </a>
+
+        <nav class="main-nav">
+          <ul class="nav-links">
+            <li class="dropdown">
+              <a href="#" class="active">HOME ▼</a>
+              <ul class="dropdown-menu">
+                <li><a href="index.html" class="active">CLASSIC HOME</a></li>
+                <li><a href="premium-home.html">PREMIUM HOME</a></li>
+              </ul>
+            </li>
+
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="services.html">SERVICES</a></li>
+            <li><a href="pricing.html">PRICING</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+
+            <li class="dropdown">
+              <a href="#dashboard">DASHBOARD ▼</a>
+              <ul class="dropdown-menu">
+                <li><a href="dashboard-user.html">USER DASHBOARD</a></li>
+                <li><a href="dashboard-admin.html">ADMIN DASHBOARD</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-ctas">
+          <button class="icon-btn mirror-toggle" title="Mirror Layout">
+            ⇄
+          </button>
+          <button id="theme-toggle" class="icon-btn" title="Toggle Theme">
+            🌓
+          </button>
+
+          <a href="login.html" class="btn btn-secondary desktop-only">LOGIN</a>
+          <a href="booking.html" class="btn btn-primary desktop-only"
+            >BOOK NOW</a
+          >
+
+          <button class="mobile-menu-btn icon-btn" aria-label="Open Menu">
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="kicker">ELITE AUTOMOTIVE CARE</span>
+        <h1>PRECISION CARE FOR EVERY DRIVE</h1>
+        <p>
+          Where performance meets perfection. Expert automotive care powered by
+          cutting-edge technology and certified professionals.
+        </p>
+        <div class="hero-actions">
+          <a href="pricing.html" class="btn btn-primary">VIEW PACKAGES</a>
+          <a href="#booking" class="btn btn-secondary">SCHEDULE APPOINTMENT</a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric"><strong>20+</strong><br />YEARS EXPERTISE</div>
+          <div class="metric"><strong>10k+</strong><br />ENGINES TUNED</div>
+          <div class="metric">
+            <strong>100%</strong><br />PRECISION GUARANTEE
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section featured-builds" id="work">
+      <div class="container section-header">
+        <span class="kicker section-kicker">RECENT WORK</span>
+        <h2>FEATURED BUILDS</h2>
+        <p>
+          A closer look at some of our latest high-performance transformations.
+        </p>
+      </div>
+
+      <div class="container grid-cards">
+        <article class="card">
+          <div class="img-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&q=80&w=600&h=400"
+              alt="Porsche 911 GT3 RS"
+              class="card-img"
+            />
+            <span class="badge">COMPLETED • 6 WEEKS</span>
+          </div>
+          <div class="card-content">
+            <h3>911 GT3 RS TRACK PACKAGE</h3>
+            <p>
+              Full roll cage installation, KW Clubsport coilovers, Akrapovic
+              titanium exhaust, and Stage 2 ECU remap.
+            </p>
+            <div class="card-stats">
+              <span><strong>547</strong> HP</span>
+              <span><strong>3.1s</strong> 0-60</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="img-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&q=80&w=600&h=400"
+              alt="Audi RS6 Avant"
+              class="card-img"
+            />
+            <span class="badge">COMPLETED • 8 WEEKS</span>
+          </div>
+          <div class="card-content">
+            <h3>RS6 AVANT STAGE 3 MONSTER</h3>
+            <p>
+              Hybrid turbo upgrade, forged internals, custom intercooler, full
+              Milltek exhaust system, and bespoke ECU calibration.
+            </p>
+            <div class="card-stats">
+              <span><strong>780</strong> HP</span>
+              <span><strong>2.9s</strong> 0-60</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer
+      style="
+        background: var(--bg-surface);
+        padding: var(--space-4) 0;
+        text-align: center;
+        border-top: 1px solid rgba(150, 150, 150, 0.1);
+        margin-top: var(--space-6);
+      "
+    >
+      <div class="container">
+        <p
+          style="color: var(--text-muted); font-weight: 600; font-size: 0.9rem"
+        >
+          &copy; 2026 Velocity Motorsports. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+  </body>
+</html>

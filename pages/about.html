@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us | Velocity</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-logo">
+          <span class="logo-text"
+            >VELOCITY<span class="accent-dot">.</span></span
+          >
+        </a>
+
+        <nav class="main-nav">
+          <ul class="nav-links">
+            <li class="dropdown">
+              <a href="#">HOME ▼</a>
+              <ul class="dropdown-menu">
+                <li><a href="index.html">CLASSIC HOME</a></li>
+                <li><a href="premium-home.html">PREMIUM HOME</a></li>
+              </ul>
+            </li>
+            <li><a href="about.html" class="active">ABOUT</a></li>
+            <li><a href="services.html">SERVICES</a></li>
+            <li><a href="pricing.html">PRICING</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+            <li class="dropdown">
+              <a href="#dashboard">DASHBOARD ▼</a>
+              <ul class="dropdown-menu">
+                <li><a href="dashboard-user.html">USER DASHBOARD</a></li>
+                <li><a href="dashboard-admin.html">ADMIN DASHBOARD</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-ctas">
+          <button class="icon-btn mirror-toggle" title="Mirror Layout">
+            ⇄
+          </button>
+          <button id="theme-toggle" class="icon-btn" title="Toggle Theme">
+            🌓
+          </button>
+
+          <a href="login.html" class="btn btn-secondary desktop-only">LOGIN</a>
+          <a href="booking.html" class="btn btn-primary desktop-only"
+            >BOOK NOW</a
+          >
+
+          <button class="mobile-menu-btn icon-btn" aria-label="Open Menu">
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section
+      class="page-header"
+      style="
+        background: url(&quot;https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&q=80&quot;)
+          center/cover;
+        height: 40vh;
+        min-height: 300px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        text-align: center;
+      "
+    >
+      <div
+        class="hero-overlay"
+        style="position: absolute; inset: 0; background: rgba(0, 0, 0, 0.7)"
+      ></div>
+      <div class="container" style="position: relative; z-index: 1">
+        <h1
+          style="
+            color: #fff;
+            font-size: 3.5rem;
+            font-weight: 900;
+            text-transform: uppercase;
+          "
+        >
+          ABOUT VELOCITY
+        </h1>
+        <p style="color: #ccc; font-weight: 600; letter-spacing: 2px">
+          THE APEX OF AUTOMOTIVE ENGINEERING
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container story-grid">
+        <div class="story-content">
+          <span class="kicker">THE ORIGINS</span>
+          <h2>OUR STORY</h2>
+          <p>
+            Founded in 2006, Velocity Motorsports began with a singular vision:
+            to bridge the gap between track-day performance and daily
+            drivability. We saw an industry full of compromises and decided to
+            build a facility where precision is non-negotiable.
+          </p>
+          <p>
+            What started as a two-bay tuning shop for European exotics has
+            evolved into a state-of-the-art diagnostic and performance center.
+            Our master technicians treat every vehicle as a testament to
+            engineering, utilizing laboratory-grade tools to extract the maximum
+            potential from your engine.
+          </p>
+          <div class="signature">
+            <h3
+              style="
+                font-size: 1.2rem;
+                font-weight: 900;
+                margin-top: var(--space-3);
+                color: var(--primary-color);
+              "
+            >
+              MARCUS VANCE
+            </h3>
+            <p
+              style="
+                font-size: 0.8rem;
+                font-weight: 600;
+                color: var(--text-muted);
+              "
+            >
+              FOUNDER & CHIEF ENGINEER
+            </p>
+          </div>
+        </div>
+
+        <div class="story-image-wrapper">
+          <img
+            src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&q=80"
+            alt="Velocity Garage"
+            class="story-img"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background: var(--bg-surface)">
+      <div class="container section-header">
+        <span class="kicker section-kicker">THE MASTERS</span>
+        <h2>MEET THE TEAM</h2>
+        <p>Certified experts dedicated to absolute precision.</p>
+      </div>
+
+      <div class="container compact-team-grid">
+        <article class="team-card">
+          <img
+            src="https://randomuser.me/api/portraits/men/32.jpg"
+            alt="Marcus Vance"
+            class="team-avatar"
+          />
+          <h3>MARCUS VANCE</h3>
+          <span class="team-role">Chief Diagnostic Engineer</span>
+        </article>
+
+        <article class="team-card">
+          <img
+            src="https://randomuser.me/api/portraits/women/44.jpg"
+            alt="Elena Rostova"
+            class="team-avatar"
+          />
+          <h3>ELENA ROSTOVA</h3>
+          <span class="team-role">Lead Tuning Specialist</span>
+        </article>
+
+        <article class="team-card">
+          <img
+            src="https://randomuser.me/api/portraits/men/75.jpg"
+            alt="David Chen"
+            class="team-avatar"
+          />
+          <h3>DAVID CHEN</h3>
+          <span class="team-role">Master Mechanic</span>
+        </article>
+
+        <article class="team-card">
+          <img
+            src="https://randomuser.me/api/portraits/men/22.jpg"
+            alt="James Wilson"
+            class="team-avatar"
+          />
+          <h3>JAMES WILSON</h3>
+          <span class="team-role">Suspension Dynamics</span>
+        </article>
+      </div>
+    </section>
+
+    <script src="../assets/js/main.js"></script>
+  </body>
+</html>
