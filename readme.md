@@ -42,7 +42,7 @@ velocity-template/
 │   ├── signup.html            # New Account Creation
 │   ├── dashboard-user.html    # Client Portal
 │   ├── dashboard2.html        # Admin Management Portal
-│   └── index.html             # Classic Homepage 
+├── index.html                 # Classic Homepage 
 └── README.md                  # Template documentation and setup instructions
 
 # 🛠️ Installation Guide
